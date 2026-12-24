@@ -1,8 +1,8 @@
-version: 0.1.4
+version: 0.1.5
 files:
-  - url: Odogwu-HQ-0.1.4-win-x64.exe
-    sha512: 3R+4e/9ONRif1YiEtXnwW/CC1AOUcuI+yOSSIi28F0YOKw5WuVmt6ZrlDG18/C63zAdcEI9+xfgaMkguMeUUHg==
-    size: 200113479
-path: Odogwu-HQ-0.1.4-win-x64.exe
-sha512: 3R+4e/9ONRif1YiEtXnwW/CC1AOUcuI+yOSSIi28F0YOKw5WuVmt6ZrlDG18/C63zAdcEI9+xfgaMkguMeUUHg==
-releaseDate: '2026-12-24T21:01:09.318Z'
+  - url: Odogwu-HQ-0.1.5-win-x64.exe
+    sha512: IWfy/N6R+iw2CHMBI6Ldt/npHuDEMhDX0gvFP3QAwgdQYf7/tgd9RJX3NDtIdG/8E+Hf58ZviDoL5TFAMc73fg==
+    size: 200160579
+path: Odogwu-HQ-0.1.5-win-x64.exe
+sha512: IWfy/N6R+iw2CHMBI6Ldt/npHuDEMhDX0gvFP3QAwgdQYf7/tgd9RJX3NDtIdG/8E+Hf58ZviDoL5TFAMc73fg==
+releaseDate: '2026-12-24T21:55:44.107Z'
